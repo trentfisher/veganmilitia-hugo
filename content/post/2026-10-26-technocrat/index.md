@@ -1,9 +1,9 @@
 ---
 author: trent
 comments: true
-draft: true
+draft: false
 date: 2026-10-26 05:39:09+00:00
-title: Card-Carrying Technocrat
+title: A Card-Carrying Technocrat
 tags:
 - technocrat
 - technocracy
