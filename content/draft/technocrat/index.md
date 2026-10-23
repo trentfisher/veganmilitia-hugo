@@ -2,7 +2,7 @@
 author: trent
 comments: true
 draft: true
-date: 2026-09-14 05:39:09+00:00
+date: 2026-10-26 05:39:09+00:00
 title: Card-Carrying Technocrat
 tags:
 - technocrat
@@ -10,7 +10,7 @@ tags:
 - technofascism
 ---
  
-{{< img-thumb src="card.jpg" alt="one of my Technocracy, Inc. membership cards">}} Some years ago I was chatting with a friend and he made some reference to someone (maybe Obama?) being a "technocrat".  He didn't expect my burst of laughter.  For all the times that word is used it is rarely used in the presense of someone who used to be a card-carrying technocrat.  Literally!
+{{< img-thumb src="card.jpg" alt="one of my Technocracy, Inc. membership cards">}} Some years ago I was chatting with a friend and he made some reference to someone (maybe Obama?) being a "technocrat".  He didn't expect my burst of laughter.  For all the times that word is used, it is rarely used in the presense of someone who used to be a card-carrying technocrat.  Literally!
  
 I have written [previously]({{<relref "2015-03-30-the-lessons-of-technocracy.markdown">}}) about the organization but generally don't spend much time thinking about it.  But, lately, it has come up several times in relation to [Elon Musk's grandfather](https://en.wikipedia.org/wiki/Joshua_N._Haldeman), who was involved with the organization before World War II.  And the things said about the organization and their ideas were often a bit skewed, at best, and downright laughable in some cases.
 
@@ -27,12 +27,12 @@ They further proposed that those who know how to actually do things should be ru
 
 I think we can all agree that for technical tasks, you want someone qualified in that field managing it.  You want a farmer deciding how to plant a crop, you want a doctor deciding what treatment is needed.  But there is a level of policy and high-level direction which the Technocrats naively left out.  Let's use the metaphor of driving somewhere in a car.  You need to do two things:  to decide where you are going, and actually operate the vehicle.  You cannot do one without the other, with no direction (policy) you'll get nowwhere or end up lost; and without a qualified operator, you'll get nowhere or end up in a crash.  So you still need a mechanism for setting policy, and, as Churchill said, Democracy is the worst form of government aside from all the other ones we have tried.  You have to have a mechanism of checks and balances to prevent abuses of power.  Sadly, Technocracy never realized that.
 
-The fact that Elon Musk's grandfather was involved in the organization is largely, if not entirely, irrelevant.  He dropped out of the organization after a few years, probably because he realized it didn't line up with his racist, autocratic views.  And certainly, if Elon actually read and was able to understand what the Technocrats were saying, he would be vehemently opposed to them.  As would every single silicon valley techbro, every venture capitalist, every last one of them.
+The fact that Elon Musk's grandfather was involved in the organization is largely, if not entirely, irrelevant.  He dropped out of the organization after a few years, probably because he realized it didn't line up with his racist, autocratic views.  And certainly, if Elon actually read and was able to understand what the Technocrats were saying, he would be vehemently opposed to them.  As would every single silicon valley techbro, every venture capitalist, every investor.  Every last one of them!
 
 The other two things that both Lepore and Duran mention were oddball factoids, included, no doubt, for sensationalistic value.
 
 It is true that in the 1940s Technocrats did wear grey suits.  It was a bit odd, but every organization does something to make its members stand out and provide a sense of unity.  And in the context of World War II a certain amount of militarism was understandable.  But the grey suits faded out by the time I was there; only a few old timers still wore them.
 
-But the assertion that Technocrats named their children like '1X1809X56' is just plain weird.  I have never heard of such a thing.  Given the size and age of the organization, it is plausible some crackpot member did this.  But to paint the entire movement with this is unfair.  It is no different than claiming all muslims are terrorists who wanted the World Trade Center destroyed.  While I would expect that from someone like [Rudy Giuliani](https://www.theguardian.com/us-news/2026/sep/07/911-ceremony-giuliani-mamdani), I would expect better from the Lepore and Duran.
+But the assertion that Technocrats gave their children names like '1X1809X56' is just plain weird.  I have never heard of such a thing outside of some [kook](https://en.wikipedia.org/wiki/Elon_Musk#Marriages,_relationships_and_children) naming his child "X Æ A-12".  Given the size and age of the organization, it is plausible some crackpot member did this.  But to paint the entire movement with this is unfair.  It is no different than claiming all muslims are terrorists who wanted the World Trade Center destroyed.  While I would expect that from someone like [Rudy Giuliani](https://www.theguardian.com/us-news/2026/sep/07/911-ceremony-giuliani-mamdani), I would expect better from the Lepore and Duran.
 
 So I am willing to stick up for the ideals of Technocracy (though they are hopelessly naive and idealistic), and I maintain that most of those ideas are in opposition to the silicon valley technofascists, and lumping the two together is irresponsible.  But I am not going to stick up for the organizaton itself (Technocracy, Inc), but I will save such a critique for another day.
