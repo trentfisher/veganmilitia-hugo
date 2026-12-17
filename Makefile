@@ -38,3 +38,6 @@ themes/hugo-xmin:
 
 # notes:
 #  new post:  hugo new post/foo.md
+
+clean:
+	find . -name '*~' -print | xargs rm -v
